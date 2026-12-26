@@ -1,4 +1,4 @@
-markdown
+
 # 🐧 Day 2: Linux Navigation & File Inspection
 
 **Date:** December 26, 2026  
